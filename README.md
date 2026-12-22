@@ -1,7 +1,7 @@
 <a href="https://matthiasseys.com">
   <picture>
     <source media="(max-width: 767px)" srcset="./assets/header-narrow.webp">
-    <img src="./assets/header-wide.webp" alt="Matthias Seys. The developer: explore further, dive deeper. The photographer: an eye for detail." width="100%">
+    <img src="./assets/header-wide.webp" alt="Matthias Seys. The developer: Explore further. Dive deeper. The photographer: an eye for detail." width="100%">
   </picture>
 </a>
 
