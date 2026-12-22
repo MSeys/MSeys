@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-**Software Quality Engineer · C#/.NET** · Kortrijk region, Belgium<br>
+**Software Engineer · C#/.NET** · Kortrijk region, Belgium<br>
 Open to a permanent role in developer tooling, test infrastructure or build automation, hybrid or remote.
 
 [Portfolio](https://dev.matthiasseys.com) · [CV](https://cv.matthiasseys.com) · [LinkedIn](https://www.linkedin.com/in/matthias-seys/) · [Email](mailto:hello@matthiasseys.com)
