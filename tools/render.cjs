@@ -1,21 +1,26 @@
-// Renders the picture of the profile README from tools/cards/poster.html into assets/profile.webp (with its rounded
-// corners see-through, for GitHub's light and dark theme alike), at twice its size, so it stays sharp.
+// Renders the header of the profile README from tools/header/header.html into assets/, wide for a computer and stacked
+// for a phone, at twice its size with see-through corners, so it fits GitHub's light and dark theme alike.
 //   npm install && node tools/render.cjs
-// The trace screenshot in it is tools/cards/src/trace.png; take a new one of trace.prototest.dev when the viewer
-// changes. CHROME points to a browser of your own; without it, Playwright's.
+// CHROME points to a browser of your own; without it, Playwright's.
 const { chromium } = require('playwright-core');
 const sharp = require('sharp');
 const path = require('path');
+const { pathToFileURL } = require('url');
 
-const page = 'file://' + path.join(__dirname, 'cards', 'poster.html').split(path.sep).join('/');
+const page = pathToFileURL(path.join(__dirname, 'header', 'header.html')).href;
 
 (async () => {
   const browser = await chromium.launch(process.env.CHROME ? { executablePath: process.env.CHROME } : {});
-  const tab = await browser.newPage({ viewport: { width: 1000, height: 1400 }, deviceScaleFactor: 2 });
-  await tab.goto(page, { waitUntil: 'networkidle' });
-  await tab.evaluate(() => document.fonts.ready);
-  const shot = await (await tab.$('.card')).screenshot({ omitBackground: true });
-  await sharp(shot).webp({ quality: 86, alphaQuality: 100 }).toFile(path.join(__dirname, '..', 'assets', 'profile.webp'));
-  console.log('rendered profile');
-  await browser.close();
+  try {
+    const tab = await browser.newPage({ viewport: { width: 1400, height: 800 }, deviceScaleFactor: 2 });
+    for (const [name, query] of [['header-wide', ''], ['header-narrow', '?narrow']]) {
+      await tab.goto(page + query, { waitUntil: 'networkidle' });
+      await tab.evaluate(() => document.fonts.ready);
+      const shot = await tab.locator('.header').screenshot({ omitBackground: true });
+      await sharp(shot).webp({ quality: 86, alphaQuality: 100 }).toFile(path.join(__dirname, '..', 'assets', name + '.webp'));
+      console.log('rendered ' + name);
+    }
+  } finally {
+    await browser.close();
+  }
 })();

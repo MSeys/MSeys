@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The header of the profile README, in the night sky of matthiasseys.com: the developer in space, the photographer
+     beside it. tools/render.cjs photographs it twice: wide for a computer, stacked (?narrow) for a phone. -->
+<style>
+@font-face { font-family: Display; src: url("display-600.woff2") format("woff2"); font-weight: 600; }
+@font-face { font-family: Cormorant; src: url("cormorant-600i.woff2") format("woff2"); font-weight: 600; font-style: italic; }
+@font-face { font-family: Mono; src: url("mono-500.woff2") format("woff2"); font-weight: 500; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: transparent; }
+.header { position: relative; width: 1400px; height: 400px; overflow: hidden; border-radius: 20px; color: #f0f5ff;
+  background: linear-gradient(90deg, #081421 0%, #101b2a 49%, #171410 77%, #110d0a 100%); }
+.orbit { position: absolute; inset: 0 34% 0 0; background: url("orbit.webp") center 66% / cover; mask-image: linear-gradient(90deg, #000 48%, transparent 98%); opacity: .8; }
+.stars { position: absolute; inset: 0 30% 0 0; background: url("stars.svg") 0 0 / 970px 540px; mask-image: linear-gradient(90deg, #000 25%, transparent 100%); }
+.photo { position: absolute; right: 0; top: 0; width: 720px; height: 400px; background: url("otter.jpg") 62% 45% / cover;
+  mask-image: linear-gradient(90deg, transparent 8%, #000 56%); filter: saturate(.9) brightness(.77); }
+.wash { position: absolute; inset: 0; background: linear-gradient(90deg, #07142415 0%, #0b1528a0 33%, #10181dd8 55%, #160e0b7a 77%, #160e0b15 100%); }
+.turtle { position: absolute; left: 12px; top: 18px; width: 275px; opacity: .5; filter: saturate(.55); mix-blend-mode: screen;
+  mask-image: radial-gradient(ellipse at 53% 44%, #000 8%, #000c 51%, #0004 80%, transparent 98%); }
+.copy { position: absolute; top: 96px; }
+.dev { right: 634px; text-align: right; }
+.ph { left: 830px; }
+.rule { position: absolute; left: 798px; top: 102px; width: 1px; height: 196px; background: linear-gradient(#a7c7f099, #e1af7699); }
+.eyebrow { font: 500 19px Mono, monospace; letter-spacing: .16em; text-transform: uppercase; }
+.dev .eyebrow { color: #b8d7fc; margin-right: -.16em; }
+.ph .eyebrow { color: #e4b47e; }
+h1 { margin-top: 20px; font: 600 62px/1.06 Display, sans-serif; letter-spacing: .012em; white-space: nowrap; }
+h1 span { display: block; }
+h1 b { font-weight: 600; color: #b8d7fc; }
+h1 b.deeper { position: relative; color: #53d9e8; }
+h1 i { position: absolute; left: 100%; font-style: normal; color: #e8bb7e; }
+h2 { margin-top: 12px; font: italic 600 76px/.88 Cormorant, serif; white-space: nowrap; }
+h2 span { display: block; color: #e4b47e; }
+
+.narrow .header { width: 780px; height: 760px; background: linear-gradient(#081421 0%, #101b2a 45%, #171410 62%, #110d0a 100%); }
+.narrow .orbit { inset: 0 0 330px; background-position: 40% 100%; mask-image: linear-gradient(#000 70%, transparent); }
+.narrow .stars { inset: 0 0 380px; mask-image: linear-gradient(#000 60%, transparent); }
+.narrow .photo { top: auto; bottom: 0; width: 780px; height: 420px; background-position: 70% 45%; mask-image: linear-gradient(transparent, #000 45%); }
+.narrow .wash { background: linear-gradient(90deg, #0a101a90 0%, #0a101a55 55%, transparent 100%); }
+.narrow .turtle { left: auto; right: 10px; top: 2px; width: 250px; }
+.narrow .copy { left: 48px; right: auto; text-align: left; }
+.narrow .dev { top: 96px; }
+.narrow .ph { top: 474px; }
+.narrow .rule { left: 48px; top: 412px; width: 300px; height: 1px; background: linear-gradient(90deg, #a7c7f099, #e1af7699, transparent); }
+.narrow .eyebrow { font-size: 26px; }
+.narrow h1 { font-size: 86px; }
+.narrow h2 { font-size: 104px; }
+</style>
+<script>if (location.search === '?narrow') document.documentElement.className = 'narrow'</script>
+</head>
+<body>
+<div class="header">
+  <div class="orbit"></div><div class="stars"></div><div class="photo"></div><div class="wash"></div>
+  <img class="turtle" src="turtle.webp" alt="">
+  <div class="copy dev"><p class="eyebrow">The developer</p><h1><span>Explore <b>further</b></span><span>Dive <b class="deeper">deeper<i>.</i></b></span></h1></div>
+  <div class="rule"></div>
+  <div class="copy ph"><p class="eyebrow">The photographer</p><h2>An eye <span>for detail.</span></h2></div>
+</div>
+</body>
+</html>

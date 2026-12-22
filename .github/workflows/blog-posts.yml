@@ -1,4 +1,4 @@
-# Keeps the Writing list in the profile README in step with the ProtoTest blog.
+# Keeps the Writing list in the profile README in step with the Engineering Journal.
 name: Latest blog posts
 
 on:
@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://prototest.dev/blog/rss.xml"
+          feed_list: "https://dev.matthiasseys.com/blog/rss.xml"
           max_post_count: 3
           # The newline before each post, not after: so the first one starts on its own line after the START comment
           # (on the same line, GitHub reads it as part of the comment's HTML, not as a list item).
