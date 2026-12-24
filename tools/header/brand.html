@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- The card of one brand (?subcoris, ?exoris, ?altioris) for the profile README: its painting, mark and name, large
+     enough to read when three of them share the width of a phone. -->
+<style>
+@font-face { font-family: Subcoris; src: url("subcoris-600.woff2") format("woff2"); }
+@font-face { font-family: Exoris; src: url("exoris-600.woff2") format("woff2"); }
+@font-face { font-family: Altioris; src: url("altioris-600.woff2") format("woff2"); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: transparent; }
+.card { position: relative; width: 440px; height: 300px; overflow: hidden; border-radius: 20px; background: center / cover; color: #f0f5ff; }
+.card::after { content: ""; position: absolute; inset: 0; background: linear-gradient(transparent 40%, #060c14d9 92%); }
+.name { position: absolute; z-index: 1; left: 0; right: 0; bottom: 26px; display: flex; align-items: center; justify-content: center; gap: 14px; font-size: 48px; line-height: 1; white-space: nowrap; }
+.name img { width: 58px; height: 58px; }
+.subcoris { background-image: url("brands/subcoris.webp"); background-position: 50% 30%; font-family: Subcoris; }
+.exoris { background-image: url("brands/exoris.webp"); background-position: 80% 40%; font-family: Exoris; }
+.altioris { background-image: url("brands/altioris.webp"); background-position: 60% 40%; font-family: Altioris; }
+.altioris .name { font-size: 46px; }
+</style>
+</head>
+<body>
+<div class="card"><p class="name"><img alt=""><span></span></p></div>
+<script>
+  const brand = location.search.slice(1), name = { subcoris: 'Subcoris', exoris: 'Exoris', altioris: 'ALTIORIS' }[brand];
+  if (!name) throw new Error(`Unknown brand: ${brand}`);
+  document.querySelector('.card').classList.add(brand);
+  document.querySelector('.name img').src = `brands/${brand}.svg`;
+  document.querySelector('.name span').textContent = name;
+</script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd" aria-label="Subcoris" role="img" viewBox="0 0 128 128">
+<title>Subcoris</title>
+<defs>
+<linearGradient id="scmd-d" x1="38%" x2="65%" y1="0%" y2="95%">
+<stop offset="0" stop-color="#83fff1"/>
+<stop offset=".25" stop-color="#10d7d2"/>
+<stop offset=".5" stop-color="#038fae"/>
+<stop offset=".75" stop-color="#05517f"/>
+<stop offset="1" stop-color="#022b58"/>
+</linearGradient>
+<linearGradient id="scmd-c" x1="74%" x2="35%" y1="8%" y2="99%">
+<stop offset="0" stop-color="#52fff2"/>
+<stop offset=".333" stop-color="#0bc9d5"/>
+<stop offset=".667" stop-color="#0379ad"/>
+<stop offset="1" stop-color="#073a6a"/>
+</linearGradient>
+<linearGradient id="scmd-e" x1="80%" x2="18%" y1="0%" y2="98%">
+<stop offset="0" stop-color="#f6ffff"/>
+<stop offset=".333" stop-color="#79fff3"/>
+<stop offset=".667" stop-color="#1debf2"/>
+<stop offset="1" stop-color="#1287ce"/>
+</linearGradient>
+<linearGradient id="scmd-a" x1="0%" x2="98%" y1="100%" y2="4%">
+<stop offset="0" stop-color="#6553ed"/>
+<stop offset=".333" stop-color="#ad82ff"/>
+<stop offset=".667" stop-color="#fcb9ff"/>
+<stop offset="1" stop-color="#6fbaff"/>
+</linearGradient>
+<linearGradient id="scmd-b" x1="0%" x2="98%" y1="100%" y2="0%">
+<stop offset="0" stop-color="#f23e94"/>
+<stop offset=".333" stop-color="#ff828a"/>
+<stop offset=".667" stop-color="#ffad72"/>
+<stop offset="1" stop-color="#f5e17e"/>
+</linearGradient>
+</defs>
+<path fill="url(#scmd-a)" d="M1 85c5-28 22-42 43-40-15 6-24 29-43 40Z"/>
+<path fill="url(#scmd-b)" d="M22 124c20-22 51-17 70-41-6 32-42 29-70 41Z"/>
+<path fill="url(#scmd-c)" d="M79 40Q64 8 21 16q-4 1-1 4 28 25 47 25Z"/>
+<path fill="url(#scmd-c)" d="M90 45c28 3 41 27 29 54q-3 4-5 0c-10-21-28-17-29-41Z"/>
+<path fill="url(#scmd-d)" d="M16 107c24-28 25-66 55-71 15-3 14 2 23-10 13-18 33-10 23 10-6 12-20 6-22 21-7 32-35 19-79 50Z"/>
+<path fill="url(#scmd-e)" d="M28 98c28-25 53-27 63-58-25 20-35 10-63 58Z"/>
+</svg>

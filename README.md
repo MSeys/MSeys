@@ -1,7 +1,7 @@
 <a href="https://matthiasseys.com">
   <picture>
     <source media="(max-width: 767px)" srcset="./assets/header-narrow.webp">
-    <img src="./assets/header-wide.webp" alt="Matthias Seys. The developer: Explore further. Dive deeper. The photographer: an eye for detail." width="100%">
+    <img src="./assets/header-wide.webp" alt="Matthias Seys. The developer: I like building things for other people. The photographer: an eye for detail." width="100%">
   </picture>
 </a>
 
@@ -10,13 +10,21 @@ Open to a permanent role in developer tooling, test infrastructure or build auto
 
 [Portfolio](https://dev.matthiasseys.com) · [CV](https://cv.matthiasseys.com) · [LinkedIn](https://www.linkedin.com/in/matthias-seys/) · [Email](mailto:hello@matthiasseys.com)
 
-I enjoy exploring how software works, why things go wrong and how we can make them better. I build tools that help people understand complex systems, simplify their work and prevent problems earlier.
+I experiment a lot, I care about the people I build for, and I love giving them their time back.
 
-## Now: Subcoris
+## What I'm building
 
-**[Subcoris](https://subcoris.dev)** is the open-source platform for software quality I'm building, starting with .NET. Its first tool makes integration tests easier to set up and failures easier to investigate.
+<p>
+  <a href="https://subcoris.dev"><img src="./assets/subcoris.webp" alt="Subcoris" width="32%"></a>
+  <a href="https://exoris.dev"><img src="./assets/exoris.webp" alt="Exoris" width="32%"></a>
+  <a href="https://altioris.dev"><img src="./assets/altioris.webp" alt="Altioris" width="32%"></a>
+</p>
 
-You can use that tool today as **[ProtoTest](https://github.com/MSeys/ProtoTest)**. It becomes Subcoris Framework with Subcoris 1.0.
+- **[Subcoris](https://subcoris.dev)** · Software quality: one test covers API, database, browser and devices, and shows what the application did when it fails.
+- **[Exoris](https://exoris.dev)** · Developer tools: small standalone .NET libraries, each good at one thing, from hiding secrets to reading SQL and JSON.
+- **[Altioris](https://altioris.dev)** · Architecture: foundations others can build on, that keep their promises when something fails, is cancelled or runs at the same time.
+
+They are in development. What you can use today is **[ProtoTest](https://github.com/MSeys/ProtoTest)**, which becomes Subcoris Framework with Subcoris 1.0:
 
 ```sh
 dotnet new install ProtoTest.Templates

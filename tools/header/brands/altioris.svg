@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Altioris">
+  <title>Altioris</title>
+  <style>
+    .rock { fill: #2b2726 }
+    .lit { fill: #a5805a }
+    @media (prefers-color-scheme: dark) { .rock { fill: #a69b92 } .lit { fill: #f5dfc1 } }
+  </style>
+  <path class="rock" d="M1 60 L12.6 33 L17.72 28.6 L19.45 60 Z"/>
+  <path class="rock" d="M24.65 60 L22.65 23.6 L32.4 4 L36.81 8.4 L39.65 60 Z"/>
+  <path class="lit" d="M44.85 60 L42.71 21 L47.6 25.4 L63 60 Z"/>
+</svg>

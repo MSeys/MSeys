@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <title>Exoris</title>
+  <defs>
+    <!-- Transparent cutout behind the sweeping horizon arc so the mark sits cleanly on any background. -->
+    <mask id="exoris-ring-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="64" height="64">
+      <rect x="0" y="0" width="64" height="64" fill="#fff"/>
+      <path d="M 3 45.5 Q 32 28.5 61 45.5" stroke="#000" stroke-width="8.5" stroke-linecap="round" fill="none"/>
+    </mask>
+  </defs>
+  <!-- Orbital ring -->
+  <circle cx="32" cy="33" r="16.5" stroke="#bddaff" stroke-width="5.2" mask="url(#exoris-ring-mask)"/>
+  <!-- Tapered horizon arc sweeping across the front -->
+  <path d="M 4 45.2 Q 32 27.6 60 45.2 Q 32 33.4 4 45.2 Z" fill="#bddaff"/>
+  <!-- Rising amber eclipse crescent outside the upper-right rim -->
+  <path d="M 38.5 10.6 Q 53.0 13.8 55.4 28.6 Q 49.4 17.8 38.5 10.6 Z" fill="#d9a46c"/>
+</svg>
